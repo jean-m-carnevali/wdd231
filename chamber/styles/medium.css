@@ -1,0 +1,25 @@
+@media screen and (min-width: 641px) and (max-width: 1024px) {
+
+    #discover-cards > div {
+        grid-template-areas:
+            "name name"
+            "image description"
+            "address description"
+            "button button";
+        grid-template-columns: minmax(0, 300px) minmax(0, 1fr);
+    }
+
+    #discover-cards figure {
+        margin-left: 1rem;
+        align-self: start;
+    }
+
+    #discover-cards img {
+        transition: filter 0.3s ease;
+    }
+
+    #discover-cards img:hover {
+        filter: brightness(75%);
+    }
+
+}
