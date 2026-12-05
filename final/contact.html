@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn more about us and join us by choosing a membership plan.">
+    <meta name="author" content="Jean Marco Carnevali">
+    <title>Contact Us - Colombia Travel</title>
+    <meta property="og:title" content="Contact us Page - Colombia Travel">
+    <meta property="og:description" content="Learn more about us and join us by choosing a membership plan.">
+    <meta property="og:image" content="https://jean-m-carnevali.github.io/wdd231/final/images/ct-logo-letters-white.png">
+    <meta property="og:url" content="https://jean-m-carnevali.github.io/wdd231/final/contact.html">
+
+    <link rel="icon" href="images/favicon-ct.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css">
+
+    <script src="scripts/dates.js" defer></script>
+    <script src="scripts/navigation.js" defer></script>
+    <script src="scripts/contact.js" defer></script>
+</head>
+<body>
+    <header>
+        <a href="index.html"><img src="images/ct-logo-letters-blue.png" alt="Colombia Travel"></a>
+        <button id="menu" class="hamburger" aria-label="Toggle menu"></button>
+        <nav id="nav-bar" class="navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="places.html">Places</a></li>
+                <li class="current"><a href="contact.html" aria-current="page">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main class="info-main">
+        <h1>Information About Us</h1>
+        <p>All you need to know about us!</p>
+        <div class="information">
+            <section class="about-contact">
+                <img src="images/ct-logo-blue.png" alt="Colombia Travel Logo">
+                <p>Colombia Travel helps visitors discover the beauty, culture, and diversity of Colombia. Explore amazing cities, breathtaking landscapes, beautiful beaches, and unique destinations. Find inspiration and useful information to plan your next adventure.</p>
+            </section>
+            <section class="info">
+                <img src="images/ct-logo-white.png" alt="Colombia Travel Logo">
+                    <p>Email: colombiatravel@example.com</p>
+                    <p>Number: +57 123 4567891</p>
+                    <p>Address: Bogotá, Colombia</p>
+                <div class="logo-image">
+                    <img src="images/colt-logo.png" alt="Colombia Travel Logo">
+                </div>
+                <p>©2026 Colombia Travel by Jean Marco Carnevali</p>
+            </section>
+        </div>
+        <div class="contact-page">
+            <h2>Join Us!</h2>
+        <section class="application-form">
+            <h2>Membership Application Form</h2>
+
+            <form method="get" action="thankyou.html">
+                
+
+                <label for="firstname">First name
+                    <input type="text" id="firstname" name="firstname" title="Enter your first name" autocomplete="given-name" required>
+                </label>
+            
+                <label for="lastname">Last name
+                    <input type="text" id="lastname" name="lastname" title="Enter your last name" autocomplete="family-name" required>
+                </label>
+            
+                <label for="email">Email
+                    <input type="email" id="email" name="email" title="Enter your email" autocomplete="email" placeholder="example@gmail.com" required>
+                </label>
+            
+                <label for="phone">Mobile Phone
+                    <input type="tel" id="phone" name="phone" title="Enter your mobile phone" autocomplete="tel" required>
+                </label>
+                <label for="address">Address
+                    <input type="text" id="address" name="address" title="Enter your Address" autocomplete="address-line1" required>
+                </label>
+            
+                <label for="membership">Membership Level
+                    <select id="membership" name="membership" title="Select your membership level" required>
+                        <option value="" disabled selected>Select a membership</option>
+                        <option value="Member">Member Travel Membership</option>
+                        <option value="Bronze">Bronze Travel Membership</option>
+                        <option value="Silver">Silver Travel Membership</option>
+                        <option value="Gold">Gold Travel Membership</option>
+                    </select>
+                </label>
+                
+                <input type="submit" class="submit" value="Submit">
+            </form>
+        </section>
+        
+        <div class="membership-levels">
+            <h2>Membership Levels</h2>
+            <div class="membership-card">
+                <img src="images/member.png" alt="Member Travel Membership">
+                <a href="#membermodal" class="membership-modal">Learn More</a>
+            </div>
+            <div class="membership-card">
+                <img src="images/bronze.png" alt="Bronze Travel Membership">
+                <a href="#bronzemodal" class="membership-modal">Learn More</a>
+            </div>
+            <div class="membership-card">
+                <img src="images/silver.png" alt="Silver Travel Membership">
+                <a href="#silvermodal" class="membership-modal">Learn More</a>
+            </div>
+            <div class="membership-card">
+                <img src="images/gold.png" alt="Gold Travel Membership">
+                <a href="#goldmodal" class="membership-modal">Learn More</a>
+            </div>
+        </div>
+
+        <dialog id="membermodal">
+            <button class="close-button" aria-label="close">✕</button>
+            <img src="images/member.png" alt="Member Travel Membership">
+            <p>Benefits include:</p>
+            <ul>
+                <li>Access to basic travel guides.</li>
+                <li>Monthly travel newsletters.</li>
+                <li>Recommendations for tourist destinations in Colombia.</li>
+            </ul>
+            <p>COST: Free</p>
+        </dialog>
+        <dialog id="bronzemodal">
+            <button class="close-button" aria-label="close">✕</button>
+            <img src="images/bronze.png" alt="Bronze Travel Membership">
+            <p>Benefits include:</p>
+            <ul>
+                <li>All Member Travel Membership benefits.</li>
+                <li>Access to exclusive travel guides.</li>
+                <li>5% discount on selected travel experiences.</li>
+                <li>Personalized destination recommendations.</li>
+            </ul>
+            <p>COST: $20</p>
+        </dialog>
+        <dialog id="silvermodal">
+            <button class="close-button" aria-label="close">✕</button>
+            <img src="images/silver.png" alt="Silver Travel Membership">
+            <p>Benefits include:</p>
+            <ul>
+                <li>All Bronze Membership benefits.</li>
+                <li>10% discount on selected travel experiences.</li>
+                <li>Personalized travel itineraries.</li>
+                <li>Early access to special travel offers.</li>
+                <li>Priority customer support.</li>
+            </ul>
+            <p>COST: $35</p>
+        </dialog>
+        <dialog id="goldmodal">
+            <button class="close-button" aria-label="close">✕</button>
+            <img src="images/gold.png" alt="Gold Travel Membership">
+            <p>Benefits include:</p>
+            <ul>
+                <li>All Silver Membership benefits.</li>
+                <li>20% discount on selected travel experiences.</li>
+                <li>Exclusive VIP tours and experiences.</li>
+                <li>Personalized vacation planning.</li>
+                <li>Access to premium travel packages.</li>
+                <li>24/7 priority travel assistance.</li>
+            </ul>
+            <p>COST: $50</p>
+        </dialog>
+        </div>
+    </main>
+    <footer>
+        <div class="footer-contact">
+            <p>Bogotá, Colombia</p>
+            <p>colombiatravel@example.com</p>
+            <p>+57 123 4567891</p>
+        </div>
+        <div class="social">
+            <a href="https://github.com/jean-m-carnevali/wdd231" target="_blank"><img src="images/github.webp" alt="Github Profile" width="50" height="50"></a>
+            <a href="https://www.linkedin.com/in/jean-marco-carnevali-rodriguez-9670193b9/" target="_blank"><img src="images/linkedin.webp" alt="Linkedin Profile" width="50" height="50"></a>
+            <a href="https://www.instagram.com/?hl=es" target="_blank"><img src="images/instagram.webp" alt="Instagram Profile" width="50" height="50"></a>
+            <a href="https://www.youtube.com/" target="_blank"><img src="images/youtube.webp" alt="Youtube Channel" width="50" height="50"></a>
+        </div>
+        <div class="footer-info">
+            <p>Jean Marco Carnevali</p>
+            <p>©<span id="currentyear"></span> Colombia Travel</p>
+            <p id="lastModified"></p>
+            <p><a href="references.html">References</a> | <a href="https://www.loom.com/share/cda3a34a399f49d8bcf00ba540b44e82">Project Video</a></p>
+        </div>
+    </footer>
+</body>
+</html>

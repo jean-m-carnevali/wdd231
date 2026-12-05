@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover the best tourist destinations in Colombia and explore its landscapes, cities, and culture.">
+    <meta name="author" content="Jean Marco Carnevali">
+    <title>Colombia Travel</title>
+    <meta property="og:title" content="Home Page - Colombia Travel">
+    <meta property="og:description" content="Discover the best tourist destinations in Colombia">
+    <meta property="og:image" content="https://jean-m-carnevali.github.io/wdd231/final/images/ct-logo-letters-white.png">
+    <meta property="og:url" content="https://jean-m-carnevali.github.io/wdd231/final/index.html">
+
+    <link rel="icon" href="images/favicon-ct.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css">
+
+    <script src="scripts/dates.js" defer></script>
+    <script src="scripts/navigation.js" defer></script>
+    <script src="scripts/index.js" type="module"></script>
+</head>
+<body>
+    <header>
+        <a href="index.html"><img src="images/ct-logo-letters-blue.png" alt="Colombia Travel"></a>
+        <button id="menu" class="hamburger" aria-label="Toggle menu"></button>
+        <nav id="nav-bar" class="navigation">
+            <ul>
+                <li class="current"><a href="index.html" aria-current="page">Home</a></li>
+                <li><a href="places.html">Places</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main>
+        <section class="hero-container">
+            <img class="back-image" src="images/hero.png" alt="hero" fetchpriority=high>
+            <div class="hero">
+                <img src="images/hero-image.jpg" alt="Colombian landscape">
+
+                <div class="hero-info">
+                    <h1>Discover Colombia</h1>
+                    <p>Explore beautiful destinations, discover vibrant cultures, and experience the natural wonders of Colombia</p>
+                    <a href="places.html">Explore Places</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="featured">
+            <h2>Featured Travels</h2>
+            <div id="featured-travels" class="membership-modal"></div>
+        </section>
+        <dialog id="medellin">
+            <button class="close-button" aria-label="Close">✕</button>
+            <h2>Medellín</h2>
+            <p>Medellín is known as the City of Eternal Spring.</p>
+            <ul>
+                <li>Explore Comuna 13.</li>
+                <li>Visit the Botanical Garden.</li>
+                <li>Enjoy beautiful mountain views.</li>
+            </ul>
+        </dialog>
+
+        <dialog id="cartagena">
+            <button class="close-button" aria-label="Close">✕</button>
+            <h2>Cartagena</h2>
+            <p>Cartagena is a beautiful historic city on the Caribbean coast.</p>
+            <ul>
+                <li>Explore the Walled City.</li>
+                <li>Visit Castillo San Felipe.</li>
+                <li>Enjoy Caribbean beaches.</li>
+            </ul>
+        </dialog>
+
+        <dialog id="santamarta">
+            <button class="close-button" aria-label="Close">✕</button>
+            <h2>Santa Marta</h2>
+            <p>Santa Marta offers beautiful beaches and natural landscapes.</p>
+            <ul>
+                <li>Visit Tayrona National Park.</li>
+                <li>Explore the historic center.</li>
+                <li>Discover the beaches of Rodadero.</li>
+            </ul>
+        </dialog>
+        <div class="information">
+            <section class="about">
+                <img src="images/ct-logo-blue.png" alt="Colombia Travel Logo">
+                <p>Colombia Travel helps visitors discover the beauty, culture, and diversity of Colombia. Explore amazing cities, breathtaking landscapes, beautiful beaches, and unique destinations. Find inspiration and useful information to plan your next adventure.</p>
+            </section>
+            <section class="questions">
+                <h2>Questions?</h2>
+                <ul>
+                    <li>What are some of the best tourist destinations to visit in Colombia?</li>
+                    <li>Where are the tourist destinations located?</li>
+                    <li>Where can I find more information about traveling in Colombia?</li>
+                </ul>
+                <a href="contact.html">Contact Us!</a>
+            </section>
+        </div>
+    </main>
+    <footer>
+        <div class="footer-contact">
+            <p>Bogotá, Colombia</p>
+            <p>colombiatravel@example.com</p>
+            <p>+57 123 4567891</p>
+        </div>
+        <div class="social">
+            <a href="https://github.com/jean-m-carnevali/wdd231" target="_blank"><img src="images/github.webp" alt="Github Profile" width="50" height="50"></a>
+            <a href="https://www.linkedin.com/in/jean-marco-carnevali-rodriguez-9670193b9/" target="_blank"><img src="images/linkedin.webp" alt="Linkedin Profile" width="50" height="50"></a>
+            <a href="https://www.instagram.com/?hl=es" target="_blank"><img src="images/instagram.webp" alt="Instagram Profile" width="50" height="50"></a>
+            <a href="https://www.youtube.com/" target="_blank"><img src="images/youtube.webp" alt="Youtube Channel" width="50" height="50"></a>
+        </div>
+        <div class="footer-info">
+            <p>Jean Marco Carnevali</p>
+            <p>©<span id="currentyear"></span> Colombia Travel</p>
+            <p id="lastModified"></p>
+            <p><a href="references.html">References</a> | <a href="https://www.loom.com/share/cda3a34a399f49d8bcf00ba540b44e82">Project Video</a></p>
+        </div>
+    </footer>
+</body>
+</html>

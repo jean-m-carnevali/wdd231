@@ -1,0 +1,107 @@
+[
+    {
+        "name": "Medellín",
+        "location": "Antioquia, Colombia",
+        "description": "Discover the city of eternal spring.",
+        "image": "images/medellin.webp",
+        "modal": "#medellin"
+    },
+    {
+        "name": "Cartagena",
+        "location": "Bolívar, Colombia",
+        "description": "Explore historic streets and Caribbean beaches.",
+        "image": "images/cartagena.webp",
+        "modal": "#cartagena"
+    },
+    {
+        "name": "Santa Marta",
+        "location": "Magdalena, Colombia",
+        "description": "Enjoy beautiful beaches and natural landscapes.",
+        "image": "images/santamarta.webp",
+        "modal": "#santamarta"
+    },
+    {
+        "name": "Bogotá",
+        "location": "Cundinamarca, Colombia",
+        "description": "Discover Colombia's capital, its museums, culture, and history.",
+        "image": "images/bogota.webp",
+        "modal": "#bogota"
+    },
+    {
+        "name": "San Andrés",
+        "location": "San Andrés and Providencia, Colombia",
+        "description": "Relax on white sandy beaches and discover the sea of seven colors.",
+        "image": "images/sanandres.webp",
+        "modal": "#sanandres"
+    },
+    {
+        "name": "Guatapé",
+        "location": "Antioquia, Colombia",
+        "description": "Explore colorful streets and enjoy spectacular lake views.",
+        "image": "images/guatape.webp",
+        "modal": "#guatape"
+    },
+    {
+        "name": "Barranquilla",
+        "location": "Atlántico, Colombia",
+        "description": "Discover a vibrant Caribbean city famous for its carnival and cultural traditions.",
+        "image": "images/barranquilla.webp",
+        "modal": "#barranquilla"
+    },
+    {
+        "name": "Villa de Leyva",
+        "location": "Boyacá, Colombia",
+        "description": "Walk through charming colonial streets and historic squares.",
+        "image": "images/villadeleyva.webp",
+        "modal": "#villadeleyva"
+    },
+    {
+        "name": "Cali",
+        "location": "Valle del Cauca, Colombia",
+        "description": "Experience salsa dancing, vibrant culture, and local traditions.",
+        "image": "images/cali.webp",
+        "modal": "#cali"
+    },
+    {
+        "name": "Barichara",
+        "location": "Santander, Colombia",
+        "description": "Discover peaceful cobblestone streets and colonial architecture.",
+        "image": "images/barichara.webp",
+        "modal": "#barichara"
+    },
+    {
+        "name": "Leticia",
+        "location": "Amazonas, Colombia",
+        "description": "Explore the Amazon rainforest and its incredible biodiversity.",
+        "image": "images/leticia.webp",
+        "modal": "#leticia"
+    },
+    {
+        "name": "Zipaquirá",
+        "location": "Cundinamarca, Colombia",
+        "description": "Visit the impressive underground Salt Cathedral.",
+        "image": "images/zipaquira.webp",
+        "modal": "#zipaquira"
+    },
+    {
+        "name": "Caño Cristales",
+        "location": "Meta, Colombia",
+        "description": "Discover one of Colombia's most colorful natural wonders.",
+        "image": "images/canocristales.webp",
+        "modal": "#canocristales"
+    },
+    {
+        "name": "Tatacoa Desert",
+        "location": "Huila, Colombia",
+        "description": "Explore extraordinary desert landscapes and beautiful night skies.",
+        "image": "images/tatacoadesert.webp",
+        "modal": "#tatacoa"
+    },
+    {
+        "name": "Las Lajas Sanctuary",
+        "location": "Nariño, Colombia",
+        "description": "Visit a magnificent Gothic-style church built over a spectacular canyon.",
+        "image": "images/laslajas.webp",
+        "modal": "#laslajas"
+    }
+]

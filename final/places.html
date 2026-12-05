@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover the best tourist destinations in Colombia and explore its landscapes, cities, and culture.">
+    <meta name="author" content="Jean Marco Carnevali">
+    <title>Explore Places - Colombia Travel</title>
+    <meta property="og:title" content="Places page - Colombia Travel">
+    <meta property="og:description" content="Discover the best tourist destinations in Colombia">
+    <meta property="og:image" content="https://jean-m-carnevali.github.io/wdd231/final/images/ct-logo-letters-white.png">
+    <meta property="og:url" content="https://jean-m-carnevali.github.io/wdd231/final/places.html">
+
+    <link rel="icon" href="images/favicon-ct.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css">
+
+    <script src="scripts/dates.js" defer></script>
+    <script src="scripts/navigation.js" defer></script>
+    <script src="scripts/places.js" type="module"></script>
+</head>
+<body>
+    <header>
+        <a href="index.html"><img src="images/ct-logo-letters-blue.png" alt="Colombia Travel"></a>
+        <button id="menu" class="hamburger" aria-label="Toggle menu"></button>
+        <nav id="nav-bar" class="navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li class="current"><a href="places.html" aria-current="page">Places</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main>
+        <section class="hero-container">
+        <section class="hero-travels">
+            <h1>Explore the best places in Colombia</h1>
+            <p class="desc">Discover the most beautiful destinations in Colombia and find your next adventure.</p>
+            <div id="featured-travels" class="membership-modal"></div>
+        </section>
+        <dialog id="medellin">
+            <button class="close-button" aria-label="Close">✕</button>
+            <h2>Medellín</h2>
+            <p>Medellín is known as the City of Eternal Spring.</p>
+            <ul>
+                <li>Explore Comuna 13.</li>
+                <li>Visit the Botanical Garden.</li>
+                <li>Enjoy beautiful mountain views.</li>
+            </ul>
+        </dialog>
+
+        <dialog id="cartagena">
+            <button class="close-button" aria-label="Close">✕</button>
+            <h2>Cartagena</h2>
+            <p>Cartagena is a beautiful historic city on the Caribbean coast.</p>
+            <ul>
+                <li>Explore the Walled City.</li>
+                <li>Visit Castillo San Felipe.</li>
+                <li>Enjoy Caribbean beaches.</li>
+            </ul>
+        </dialog>
+
+        <dialog id="santamarta">
+            <button class="close-button" aria-label="Close">✕</button>
+            <h2>Santa Marta</h2>
+            <p>Santa Marta offers beautiful beaches and natural landscapes.</p>
+            <ul>
+                <li>Visit Tayrona National Park.</li>
+                <li>Explore the historic center.</li>
+                <li>Discover the beaches of Rodadero.</li>
+            </ul>
+        </dialog>
+        <dialog id="bogota">
+            <button class="close-button" aria-label="Close">✕</button>
+            <h2>Bogotá</h2>
+            <p>Bogotá is the capital of Colombia, offering a combination of history, art, culture, and beautiful mountain landscapes.</p>
+            <ul>
+                <li>Visit Monserrate and enjoy panoramic city views.</li>
+                <li>Explore the Gold Museum.</li>
+                <li>Walk through the historic streets of La Candelaria.</li>
+            </ul>
+        </dialog>
+        <dialog id="sanandres">
+            <button class="close-button" aria-label="Close">✕</button>
+            <h2>San Andrés</h2>
+            <p>San Andrés is a Caribbean island famous for its crystal-clear waters, tropical climate, and beautiful coral reefs.</p>
+            <ul>
+                <li>Swim in the Sea of Seven Colors.</li>
+                <li>Visit Johnny Cay.</li>
+                <li>Explore marine life through snorkeling.</li>
+            </ul>
+        </dialog>
+
+        <dialog id="guatape">
+            <button class="close-button" aria-label="Close">✕</button>
+            <h2>Guatapé</h2>
+            <p>Guatapé is a colorful town surrounded by mountains and an impressive reservoir, known for its decorated buildings.</p>
+            <ul>
+                <li>Climb the famous Piedra del Peñol.</li>
+                <li>Explore the colorful streets of Guatapé.</li>
+                <li>Enjoy a boat tour around the reservoir.</li>
+            </ul>
+        </dialog>
+
+        <dialog id="barranquilla">
+            <button class="close-button" aria-label="Close">✕</button>
+            <h2>Barranquilla</h2>
+            <p>Barranquilla is a vibrant Caribbean city known for its colorful carnival, musical traditions, cultural diversity, and warm atmosphere.</p>
+            <ul>
+                <li>Experience the famous Barranquilla Carnival.</li>
+                <li>Walk along the Gran Malecón del Río.</li>
+                <li>Visit the iconic Window to the World monument.</li>
+            </ul>
+        </dialog>
+
+        <dialog id="villadeleyva">
+            <button class="close-button" aria-label="Close">✕</button>
+            <h2>Villa de Leyva</h2>
+            <p>Villa de Leyva is a historic town recognized for its colonial buildings, cobblestone streets, and impressive main square.</p>
+            <ul>
+                <li>Visit the famous Plaza Mayor.</li>
+                <li>Discover the Fossil Museum.</li>
+                <li>Explore the beautiful Pozos Azules.</li>
+            </ul>
+        </dialog>
+
+        <dialog id="cali">
+            <button class="close-button" aria-label="Close">✕</button>
+            <h2>Cali</h2>
+            <p>Cali is internationally recognized for its salsa culture, lively atmosphere, music, and traditional Colombian cuisine.</p>
+            <ul>
+                <li>Learn how to dance salsa.</li>
+                <li>Visit the Cristo Rey monument.</li>
+                <li>Explore the San Antonio neighborhood.</li>
+            </ul>
+        </dialog>
+
+        <dialog id="barichara">
+            <button class="close-button" aria-label="Close">✕</button>
+            <h2>Barichara</h2>
+            <p>Barichara is a peaceful colonial town famous for its white buildings, traditional architecture, and stone streets.</p>
+            <ul>
+                <li>Walk along its historic cobblestone streets.</li>
+                <li>Explore the Camino Real to Guane.</li>
+                <li>Enjoy spectacular mountain views.</li>
+            </ul>
+        </dialog>
+
+        <dialog id="leticia">
+            <button class="close-button" aria-label="Close">✕</button>
+            <h2>Leticia</h2>
+            <p>Leticia is a gateway to the Amazon rainforest, offering opportunities to discover wildlife, rivers, and indigenous cultures.</p>
+            <ul>
+                <li>Explore the Amazon River by boat.</li>
+                <li>Discover the biodiversity of the rainforest.</li>
+                <li>Learn about local indigenous traditions.</li>
+            </ul>
+        </dialog>
+
+        <dialog id="zipaquira">
+            <button class="close-button" aria-label="Close">✕</button>
+            <h2>Zipaquirá</h2>
+            <p>Zipaquirá is a historic town best known for its magnificent Salt Cathedral, constructed inside an underground salt mine.</p>
+            <ul>
+                <li>Explore the underground Salt Cathedral.</li>
+                <li>Visit the historic town center.</li>
+                <li>Discover the history of salt mining.</li>
+            </ul>
+        </dialog>
+
+        <dialog id="canocristales">
+            <button class="close-button" aria-label="Close">✕</button>
+            <h2>Caño Cristales</h2>
+            <p>Caño Cristales is a spectacular river known for the vibrant colors created by aquatic plants during certain seasons.</p>
+            <ul>
+                <li>Discover the colorful river.</li>
+                <li>Explore natural waterfalls and rock formations.</li>
+                <li>Enjoy guided nature walks.</li>
+            </ul>
+        </dialog>
+
+        <dialog id="tatacoa">
+            <button class="close-button" aria-label="Close">✕</button>
+            <h2>Tatacoa Desert</h2>
+            <p>The Tatacoa Desert features impressive dry landscapes, colorful rock formations, and excellent conditions for stargazing.</p>
+            <ul>
+                <li>Explore the red landscapes of Cuzco.</li>
+                <li>Visit the gray landscapes of Los Hoyos.</li>
+                <li>Observe the stars at an astronomical observatory.</li>
+            </ul>
+        </dialog>
+
+        <dialog id="laslajas">
+            <button class="close-button" aria-label="Close">✕</button>
+            <h2>Las Lajas Sanctuary</h2>
+            <p>Las Lajas Sanctuary is a stunning neo-Gothic church located near Ipiales, Nariño. Built over the Guáitara River canyon, it is famous for its impressive architecture, religious history, and breathtaking natural surroundings.</p>
+            <ul>
+                <li>Explore the sanctuary and its magnificent architecture.</li>
+                <li>Enjoy spectacular views of the Guáitara River canyon.</li>
+                <li>Take a cable car ride to admire the surrounding landscapes.</li>
+            </ul>
+        </dialog>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-contact">
+            <p>Bogotá, Colombia</p>
+            <p>colombiatravel@example.com</p>
+            <p>+57 123 4567891</p>
+        </div>
+        <div class="social">
+            <a href="https://github.com/jean-m-carnevali/wdd231" target="_blank"><img src="images/github.webp" alt="Github Profile" width="50" height="50"></a>
+            <a href="https://www.linkedin.com/in/jean-marco-carnevali-rodriguez-9670193b9/" target="_blank"><img src="images/linkedin.webp" alt="Linkedin Profile" width="50" height="50"></a>
+            <a href="https://www.instagram.com/?hl=es" target="_blank"><img src="images/instagram.webp" alt="Instagram Profile" width="50" height="50"></a>
+            <a href="https://www.youtube.com/" target="_blank"><img src="images/youtube.webp" alt="Youtube Channel" width="50" height="50"></a>
+        </div>
+        <div class="footer-info">
+            <p>Jean Marco Carnevali</p>
+            <p>©<span id="currentyear"></span> Colombia Travel</p>
+            <p id="lastModified"></p>
+            <p><a href="references.html">References</a> | <a href="https://www.loom.com/share/cda3a34a399f49d8bcf00ba540b44e82">Project Video</a></p>
+        </div>
+    </footer>
+</body>
+</html>
