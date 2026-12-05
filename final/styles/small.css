@@ -595,3 +595,7 @@ dialog img {
 .thankyou {
     padding: 20px;
 }
+
+.references h2 {
+    text-align: left;
+}

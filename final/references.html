@@ -7,15 +7,37 @@
     <meta name="author" content="Jean Marco Carnevali">
     <title>Colombia Travel | References</title>
     <meta property="og:title" content="References - Colombia Travel">
-    <meta property="og:description" content="All references Colombia Travel">
+    <meta property="og:description" content="Explore all the references used to create the Colombia Travel website.">
     <meta property="og:image" content="https://jean-m-carnevali.github.io/wdd231/final/images/hero-image.jpg">
     <meta property="og:url" content="https://jean-m-carnevali.github.io/wdd231/final/references.html">
     <meta property="og:type" content="website">
 
     <link rel="icon" href="images/favicon-ct.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css">
+
+    <script src="scripts/dates.js" defer></script>
+    <script src="scripts/navigation.js" defer></script>
 </head>
 <body>
-    <h1>Colombia Travel | References</h1>
+    <header>
+        <a href="index.html"><img src="images/ct-logo-letters-blue.png" alt="Colombia Travel"></a>
+        <button id="menu" class="hamburger" aria-label="Toggle menu"></button>
+        <nav id="nav-bar" class="navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="places.html">Places</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="references">
+        <h1>Colombia Travel | References</h1>
     <h2>Images</h2>
     <p>Backround Image: I created it in the Figma app</p>
     <p>Logos: I created all the logos in the Figma app.</p>
@@ -81,5 +103,25 @@
     <p>All of the website's text, product descriptions, and prices are written by me.</p>
 
     <a href="index.html">Return Colombia Travel Home</a>
+    </main>
+    <footer>
+        <div class="footer-contact">
+            <p>Bogotá, Colombia</p>
+            <p>colombiatravel@gmail.com</p>
+            <p>+57 123 4567891</p>
+        </div>
+        <div class="social">
+            <a href="https://github.com/jean-m-carnevali/wdd231" target="_blank"><img src="images/github.webp" alt="Github Profile" width="50" height="50"></a>
+            <a href="https://www.linkedin.com/in/jean-marco-carnevali-rodriguez-9670193b9/" target="_blank"><img src="images/linkedin.webp" alt="Linkedin Profile" width="50" height="50"></a>
+            <a href="https://www.instagram.com/?hl=es" target="_blank"><img src="images/instagram.webp" alt="Instagram Profile" width="50" height="50"></a>
+            <a href="https://www.youtube.com/" target="_blank"><img src="images/youtube.webp" alt="Youtube Channel" width="50" height="50"></a>
+        </div>
+        <div class="footer-info">
+            <p>Jean Marco Carnevali</p>
+            <p>©<span id="currentyear"></span> Colombia Travel</p>
+            <p id="lastModified"></p>
+            <p><a href="references.html">References</a> | <a href="https://www.loom.com/share/cda3a34a399f49d8bcf00ba540b44e82">Project Video</a></p>
+        </div>
+    </footer>
 </body>
 </html>
