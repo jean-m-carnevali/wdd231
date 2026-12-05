@@ -17,14 +17,6 @@
         display: block;
     }
 
-    .navigation ul {
-        display: flex;
-    }
-
-    .navigation a {
-        border: none;
-    }
-
     .logo {
         height: auto;
         width: 10rem;
